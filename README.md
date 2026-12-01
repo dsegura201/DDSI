@@ -65,7 +65,3 @@ streamlit run Main.py
 ```
 
 > 🔐 La conexión se configura con tu usuario y contraseña de Oracle en `functions.py`. 
-
-<p align="center">
-  <b>David Segura Sánchez</b> · <a href="https://github.com/dsegura201">@dsegura201</a>
-</p>
